@@ -2,7 +2,7 @@
 
 How to report a bug:
 
-first you go to the product page ([Click mich](https://github.com/justinweichTV/spigotmc.orgapp/))
+first you go to the product page ([Click me](https://github.com/justinweichTV/spigotmc.orgapp/))
 
 Then navigate to issues and add a issues
 
